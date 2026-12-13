@@ -1,8 +1,32 @@
 {
- "date": "2026-12-12",
- "generated_at": "2026-12-12T05:41+01:00",
- "count": 9,
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T05:41+01:00",
+ "count": 4,
  "articles": [
+  {
+   "title": "Corgi walks along snow-cleared path in Liaoning",
+   "summary": "A pet owner shovels a narrow path through fresh snow while their corgi happily follows along, staying on the clear walkway in Liaoning, China.",
+   "link": "https://www.msn.com/en-us/lifestyle/other/corgi-walks-along-snow-cleared-path-in-liaoning/vi-AA2jr3zo",
+   "source": "Amazon S3 on MSN",
+   "published": "2026-12-12T19:09:29+00:00",
+   "image": "http://www.bing.com/th?id=ONUT.KDtc7QXQB0U8gly9v_8Ajw&pid=News",
+   "lang": "en",
+   "title_hu": "Corgi sétál a hótakarított ösvényen Liaoningban",
+   "summary_hu": "Egy kisállattulajdonos egy keskeny ösvényen lapátol át friss havon, miközben corgija boldogan követi, és a tiszta sétányon marad a kínai Liaoningban.",
+   "category": "Corgi hírek"
+  },
+  {
+   "title": "PHOTOS: Corgis in their holiday best",
+   "summary": "LONDON — Around 150 corgis — and their human owners — enjoyed a nice stroll recently through some of London’s parks to pay their annual Christmas homage to the late Queen Elizabeth II. Wearing their ...",
+   "link": "https://www.dnews.com/the-scoop/photos-corgis-in-their-holiday-best-228f9fbb",
+   "source": "Moscow-Pullman Daily News",
+   "published": "2026-12-12T00:00:00+00:00",
+   "image": "http://www.bing.com/th?id=ONUT.597rFPLJSNfTXHE2Q1T0dg&pid=News",
+   "lang": "de",
+   "title_hu": "FOTÓK: A Corgis a legjobb nyaraláson",
+   "summary_hu": "LONDON – Körülbelül 150 corgi – és emberi tulajdonosaik – tett kellemes sétát a közelmúltban néhány londoni parkban, hogy leróják éves karácsonyi tiszteletüket a néhai II. Erzsébet királynő előtt. Viselve a...",
+   "category": "Királyi corgik"
+  },
   {
    "title": "St. Petersburg Man, 35, Jailed After Witnesses Say He Choked, Slammed Corgi",
    "summary": "",
@@ -16,30 +40,6 @@
    "category": "Corgi hírek"
   },
   {
-   "title": "A Very Corgi Christmas",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNalVENHJsSGRyUk9PdHRZUi1GWjFPUjg3U1JVQ1VRTUkwZmphZkRsYkFmdHktaWh2REk2cDcxVmlsYzJaQ0s3N1hiRjVtcUpzcXBUand5aWxwNnZwZ000RURodUdERXBpOVFNYmZ4b21lYkNBSHBNS0FDWURVRlk1NTEtcHZCZUVHcy1LU0JEQ1pzUVJ0SmJhMzJOWjU0UzlDVy11STVkUGVKZWp0eXZ5NE5B?oc=5",
-   "source": "PORT",
-   "published": "2026-12-11T08:41:39+00:00",
-   "image": "",
-   "lang": "hu",
-   "title_hu": "A Very Corgi Christmas",
-   "summary_hu": "",
-   "category": "Corgi hírek"
-  },
-  {
-   "title": "Corgi puppy wants to stay close to mom",
-   "summary": "An affectionate little corgi makes it perfectly clear that staying close to mom is the only plan for the day ...",
-   "link": "https://www.msn.com/en-us/news/other/corgi-puppy-wants-to-stay-close-to-mom/vi-AA2crQMd",
-   "source": "Claws & Effect on MSN",
-   "published": "2026-12-11T08:09:46+00:00",
-   "image": "http://www.bing.com/th?id=ONUT.3FORlpIVQO4Mpec9zhRMTg&pid=News",
-   "lang": "en",
-   "title_hu": "A corgi kölyökkutya az anyja közelében szeretne maradni",
-   "summary_hu": "Egy gyengéd kis corgi tökéletesen egyértelművé teszi, hogy az anya közelében maradni az egyetlen terve a napra...",
-   "category": "Corgi hírek"
-  },
-  {
    "title": "Two Tiny Corgi Puppies Try to Herd Baby Goats as Their Natural Instincts Take Over",
    "summary": "Two little corgi puppies recently discovered that getting a group of baby goats to follow directions is easier said than done. What was supposed to be an introduction to their new farm friends ...",
    "link": "https://www.yahoo.com/lifestyle/pets-animals/articles/two-tiny-corgi-puppies-try-143011567.html",
@@ -50,121 +50,61 @@
    "title_hu": "Két apró corgi kölyökkutya megpróbál kecskéket terelni, miközben természetes ösztöneik átveszik az uralmat",
    "summary_hu": "Két kis corgi kölyökkutya nemrég fedezte fel, hogy könnyebb mondani, mint megtenni, hogy egy csoport kecskét kövessenek az utasítások követésére. Aminek a bemutatkozásnak kellett volna lennie az új tanyasi barátaiknak...",
    "category": "Corgi hírek"
-  },
-  {
-   "title": "New York, NY - Cardigan Welsh Corgi. Meet Mochi 4086 a Pet for Adoption",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjVfbVZqRmFDZHpETGZVYVV5NEQ5clZPRDVoNm1iN0RiYzRRZDNzZldPOTRncFdhZnJoVW1mTnZDOUNCeE5kMTliLW5fakZYVGo0djkwU2p1VU1ESUEzUlUxbUtGN1FzejlnSjM1QkFOaWh5TENXWkRLZzdiMW4tcGtKNnhZenZQ?oc=5",
-   "source": "Adopt a Pet",
-   "published": "2026-12-11T04:25:28+00:00",
-   "image": "",
-   "lang": "en",
-   "title_hu": "New York, NY - Cardigan Welsh Corgi. Ismerje meg Mochi 4086 örökbefogadó kedvencét",
-   "summary_hu": "",
-   "category": "Mentés és örökbefogadás"
-  },
-  {
-   "title": "A Royal Corgi Christmas - Weihnachten wird königlich im TV Programm: 11.12. - 20:15 - Super RTL",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU210emlCSHRacXk1X0FjLUtpaXpBUUk5aHhvQU13amlGd2QtR3JMMHRHTzdHOTBYWF83U25vek5DaThjZFFGOC03N1gxVTVZTGZCbEJTT054LTd3cXlSVlc0N2xxSkRhdU9BX25fUy1mQ1BKQWoydmhHdzBsek9IZGJkWktDUVUxM0NvLXdvLUJLclFONS1ET1I5RW5qMFNiOFE?oc=5",
-   "source": "HÖRZU",
-   "published": "2026-12-10T23:46:08+00:00",
-   "image": "",
-   "lang": "de",
-   "title_hu": "Királyi corgi karácsony – A karácsony királyi lesz a tévéműsorban: december 11. - 20:15 - Szuper RTL",
-   "summary_hu": "",
-   "category": "Királyi corgik"
-  },
-  {
-   "title": "Corgi Names Former OCC Director Dave Stankiewicz General Counsel Of Proposed Corgi Bank",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEVXYnBFZzI5NEtFSFFIdFBTdEtZUlBRcVB1VW5aSHItUDVmWG9rTVo0SXlaUGI3NzFhcDFEVzYxUWRCd2hsblhCOXU1Z0FyUElKSnFFWGFLTXNpeW1JM1RiVVRxWHdrbTZvcExqWUJrMVltWW1uQ05yZHZicHVrSTF6Vm1uR1llWUxzSGJwejQ4eV9zYTA2OU9mOUFkU0d5Nklfem1GcmlTT2c?oc=5",
-   "source": "Pulse 2.0",
-   "published": "2026-12-10T20:19:37+00:00",
-   "image": "",
-   "lang": "en",
-   "title_hu": "A Corgi a Proposed Corgi Bank korábbi OCC-igazgatója, Dave Stankiewicz főtanácsos",
-   "summary_hu": "",
-   "category": "Corgi hírek"
-  },
-  {
-   "title": "Why 150 Corgis Donned Festive Sweaters for a Holiday Stroll Past Buckingham Palace",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE10ZlZpcDJvcWVPS2ZGQVhOREl0OC1tRm1fbzNsYTRHaHFLMERHYXktSjhtN3ZMT3cyWnZmaG9fYjZhRlo0Nmt1eXU1djI?oc=5",
-   "source": "101 WIXX",
-   "published": "2026-12-10T19:54:33+00:00",
-   "image": "",
-   "lang": "en",
-   "title_hu": "Miért vett fel 150 Corgis ünnepi pulóvert egy nyaraláshoz a Buckingham-palota mellett?",
-   "summary_hu": "",
-   "category": "Királyi corgik"
-  },
-  {
-   "title": "150 karácsonyi pulóveres corgi lepte el Londont",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTEp2X3MzMHFvY3pqVm16Zy1zcW5aWTgzalNBcnQyOFdES1hXSVNzVGVicVJVSXNxSzhIXzRxMnRxSGc2TTlhRnBOTGNxdmU4czR3UmtmUlVqYnVHdl9PVFFRcy1zbE4ybU1KMVkzdjRCcWQyYjF1YlJ1aWRPeWM2a08ycDhFcWfSAYcBQVVfeXFMUExKdl9zMzBxb2N6alZtemctc3FuWlk4M2pTQXJ0MjhXREtYV0lTc1RlYnFSVUlzcUs4SF80cTJ0cUhnNk05YUZwTkxjcXZlOHM0d1JrZlJVamJ1R3ZfT1RRUXMtc2xOMm1NSjFZM3Y0QnFkMmIxdWJSdWlkT3ljNmtPMnA4RXFn?oc=5",
-   "source": "INSTYLEMEN",
-   "published": "2026-12-10T05:45:54+00:00",
-   "image": "",
-   "lang": "hu",
-   "title_hu": "150 karácsonyi pulóveres corgi lepte el Londont",
-   "summary_hu": "",
-   "category": "Corgi hírek"
   }
  ],
  "quiz": [
   {
-   "date": "2025-12",
+   "date": "2022-12",
    "region": "Világ",
-   "title_hu": "Corgik versenyeztek a félidőben a SoFi Stadiumban",
-   "title_orig": "Corgis Race At Halftime At SoFi Stadium",
+   "title_hu": "Karácsonyi pulcsiba öltöztetett corgik masíroztak London utcáin",
+   "title_orig": "",
    "summary_hu": "",
-   "source": "Los Angeles Chargers",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpRmtScmItWnFKRGRrNWVwbEx1QmZPZHBSX29oMGxkZm5Ub0pHZzdPRVVadmNSYjZNZlpoSExpeEU5TXdRMnE4eVA0WVRDSG9nakctVlpvTjdORXJxTHhJYUpUdDNncENWdnlCZUY4VEJfNjV4MWtNY0pR?oc=5",
+   "source": "24.hu",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVnVrUHhzczl4bE5Zd1B1THRHemNacGtYTnp0bm5kelVvZFhEU3FfTzdBNzdSX1d3ZEZlWHI0bmZXc2NZUHdOMFEyVUt4LVg1bVJnVzVnNnRYbFJfZWNGbVR4MXpIbS1LMUtaNEFkZHJnSzJ1NzZzazBSdjEtZjBqZmEyOVhtUQ?oc=5",
    "fake": false,
    "id": 0
   },
   {
-   "date": "2026-08",
+   "date": "2020-07",
    "region": "Világ",
-   "title_hu": "Rövid lábak, nagy egyéniségek: a corgik vették át Vilniust",
-   "title_orig": "A race of short legs and big personalities: corgis take over Vilnius",
-   "summary_hu": "",
-   "source": "Yahoo News UK",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JZmtrTURnZ2RCekZhTnRhWm44NGNubDVibU1VQm1HY2FCaU1pQnlabGozNFhEc3RMMTBfTTVaRDBhWFRVWXhEVDR0ZW5wajB3MTZHU0R1Y05XaTVYOUxKM1gyd3MtTjZUcFBveU1HeDdvY3pjSTdXcE15cVZBTUk?oc=5",
-   "fake": false,
-   "id": 1
-  },
-  {
-   "date": "2021-11",
-   "region": "Világ",
-   "title_hu": "Corgi-úszóversenyt rendeztek egy kiotói strandon a szezon utolsó napján",
-   "summary_hu": "A rövid lábú versenyzők többsége mentőmellényben indult. A győztes egy Biscuit nevű kutya lett.",
-   "explanation": "Ez a verseny sosem volt.",
+   "title_hu": "Corgis futamot tartottak a salzburgi lóversenypályán a szünetben – Teddy nyert",
+   "summary_hu": "A nézők a lovak helyett a corgiknak szurkoltak a legjobban. Több kutya félúton inkább a közönséghez szaladt.",
+   "explanation": "Ezen a pályán nem volt corgi-futam – kamu.",
    "source": "",
    "link": "",
    "title_orig": "",
    "fake": true,
+   "id": 1
+  },
+  {
+   "date": "2026-03",
+   "region": "Világ",
+   "title_hu": "Meg akarták enni őket, de megszöktek: egy corgi vezette hazáig a falkáját 17 kilométeren át",
+   "title_orig": "",
+   "summary_hu": "",
+   "source": "Sassy | szmo.hu",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYlNaVVJnWHFlaTBTYWk5OW55TnhDQjhlTjh4UUFzQ2VUWTVLMDlGS2k2NGpuMUtKdFo2TWJZbExqT08tajdkd2pxWDlJYnByMkpfLVlfREFTMUlHZ1hzWFVHWkoycUdiNlF2LWxEZjF1ZEVYYjc0X3RkdV8zYzhDSmVRLXlOd0x1TWFuanpINmNHejhhNFRURkFmZm5ubTFWYTVZQndSYjJSalhfQjRCVEpn?oc=5",
+   "fake": false,
    "id": 2
   }
  ],
  "images": [
   {
-   "file": "data/img/2026-12-12-1.jpg",
+   "file": "data/img/2026-12-13-1.jpg",
    "grid": 4,
    "author": "Dog CEO / Stanford Dogs",
    "license": "kutatási adatbázis",
    "page": "https://dog.ceo"
   },
   {
-   "file": "data/img/2026-12-12-2.jpg",
+   "file": "data/img/2026-12-13-2.jpg",
    "grid": 6,
    "author": "Dog CEO / Stanford Dogs",
    "license": "kutatási adatbázis",
    "page": "https://dog.ceo"
   },
   {
-   "file": "data/img/2026-12-12-3.jpg",
+   "file": "data/img/2026-12-13-3.jpg",
    "grid": 12,
    "author": "Dog CEO / Stanford Dogs",
    "license": "kutatási adatbázis",
@@ -176,14 +116,14 @@
    "sign": "Kos",
    "symbol": "♈",
    "dates": "márc. 21. – ápr. 19.",
-   "text": "A Kos-corgi energiája ma a csúcson van: a postás már előre fél. Az esti órákban hízelgési offenzíva várható a vacsora környékén.",
-   "treat": "egy szem áfonya",
-   "activity": "pocakvakarás",
-   "tip": "Vigyázz a vacsorádra: ma különösen meggyőző a tekintete.",
+   "text": "A Kos-corgi ma fejjel megy a falnak – pontosabban a kanapépárnának. Ma ismét rájön, hogy a farkát nem éri el. Nem adja fel.",
+   "treat": "sajtkocka",
+   "activity": "napozás",
+   "tip": "Ma kérj tőle dupla adag puszit – bőkezű napja van.",
    "ratings": {
-    "Falánkság": 5,
-    "Sétakedv": 1,
-    "Csínytevés": 1,
+    "Falánkság": 3,
+    "Sétakedv": 5,
+    "Csínytevés": 3,
     "Bújós kedv": 2
    }
   },
@@ -191,74 +131,74 @@
    "sign": "Bika",
    "symbol": "♉",
    "dates": "ápr. 20. – máj. 20.",
-   "text": "A Bika-corgi ma nem siet. Soha nem siet. Kivéve, ha zörög a zacskó. A csillagok szerint ma elkapja azt a legyet. Vagy legalábbis nagyon közel kerül hozzá.",
-   "treat": "brokkolirózsa (egy kicsi)",
-   "activity": "napozás",
-   "tip": "Egy extra sétakör ma csodákra képes.",
+   "text": "A Bika-corgi ma nem siet. Soha nem siet. Kivéve, ha zörög a zacskó. Ma bátran megugatja a postást. Utána farokcsóválással kér bocsánatot – vagyis popsiriszálással, mert farokból nem sok jutott.",
+   "treat": "görögdinnye-kocka (mag nélkül)",
+   "activity": "pacsi-gyakorlás",
+   "tip": "Dicsérd meg a füleit. Tudja, hogy szépek, de jólesik hallani.",
    "ratings": {
-    "Falánkság": 5,
-    "Sétakedv": 2,
-    "Csínytevés": 4,
-    "Bújós kedv": 4
+    "Falánkság": 4,
+    "Sétakedv": 1,
+    "Csínytevés": 1,
+    "Bújós kedv": 2
    }
   },
   {
    "sign": "Ikrek",
    "symbol": "♊",
    "dates": "máj. 21. – jún. 20.",
-   "text": "Az Ikrek-corgi ma két dolgot akar egyszerre: aludni és játszani. Ma egész popsiriszálva jön üdvözölni – ez lesz a nap legjobb pillanata.",
-   "treat": "főtt pulykafalat",
-   "activity": "délutáni szundi",
-   "tip": "A zoknikat ma tedd biztonságos magasságba.",
+   "text": "Az Ikrek-corgi ma beszédes kedvében van – minden mókusról lesz véleménye. Ma a lépcső lesz a legnagyobb ellenfele, de diadalt arat.",
+   "treat": "rágócsont",
+   "activity": "labdakergetés",
+   "tip": "Fotózd le ma – különösen fotogén napja van.",
    "ratings": {
-    "Falánkság": 5,
-    "Sétakedv": 5,
+    "Falánkság": 4,
+    "Sétakedv": 2,
     "Csínytevés": 4,
-    "Bújós kedv": 4
+    "Bújós kedv": 2
    }
   },
   {
    "sign": "Rák",
    "symbol": "♋",
    "dates": "jún. 21. – júl. 22.",
-   "text": "A Rák-corgi ma nagyon érzékeny: egy leejtett sajtdarab is könnyeket csalhat a szemébe (az örömtől). Ma a lépcső lesz a legnagyobb ellenfele, de diadalt arat.",
+   "text": "A Rák-corgi ma ragaszkodóbb a szokásosnál – a fürdőszobába is elkísér. Egy kedves idegen ma megdicséri a fenekét. Büszke lesz rá egész nap.",
    "treat": "egy szem áfonya",
-   "activity": "szimatséta",
-   "tip": "Nézzetek ki együtt az ablakon egy kicsit. Fontos megbeszélnivalótok van.",
+   "activity": "terelés (lehetőleg nem a szomszéd gyerekeit)",
+   "tip": "Ha sajtot eszel, ne az orra előtt tedd – vagy készülj az osztozkodásra.",
    "ratings": {
     "Falánkság": 5,
     "Sétakedv": 1,
-    "Csínytevés": 4,
-    "Bújós kedv": 5
+    "Csínytevés": 3,
+    "Bújós kedv": 4
    }
   },
   {
    "sign": "Oroszlán",
    "symbol": "♌",
    "dates": "júl. 23. – aug. 22.",
-   "text": "Az Oroszlán-corgi ma tudja, hogy ő a környék legszebbje. Igaza van. A nap folyamán legalább egyszer hangosan sóhajt, milyen nehéz az élet. Közben a legpuhább takarón fekszik.",
-   "treat": "uborkakarika",
-   "activity": "bújócska a takaró alatt",
-   "tip": "Rejts el egy jutalomfalatot – ma kiváló szimatoló napja van.",
+   "text": "Az Oroszlán-corgi ma tapsot vár minden egyes „ül” után. Váratlan pusziesőre számíthatsz.",
+   "treat": "görögdinnye-kocka (mag nélkül)",
+   "activity": "zoomie a kertben",
+   "tip": "Ma kérj tőle dupla adag puszit – bőkezű napja van.",
    "ratings": {
-    "Falánkság": 5,
+    "Falánkság": 3,
     "Sétakedv": 5,
-    "Csínytevés": 4,
-    "Bújós kedv": 3
+    "Csínytevés": 1,
+    "Bújós kedv": 1
    }
   },
   {
    "sign": "Szűz",
    "symbol": "♍",
    "dates": "aug. 23. – szept. 22.",
-   "text": "A Szűz-corgi ma precíz: pontosan 17:59-kor jelzi, hogy 18:00-kor vacsora van. Valaki ma azt mondja rá: „Olyan, mint egy kenyér!” Ő ezt bóknak veszi. Jogosan.",
-   "treat": "rágócsont",
-   "activity": "zoomie a kertben",
-   "tip": "Rejts el egy jutalomfalatot – ma kiváló szimatoló napja van.",
+   "text": "A Szűz-corgi ma precíz: pontosan 17:59-kor jelzi, hogy 18:00-kor vacsora van. Ma valaki megkérdezi tőle: „Ki a jó kutya?” A válasz meglepő lesz: ő.",
+   "treat": "banánkarika",
+   "activity": "pocakvakarás",
+   "tip": "Ma egy ölelés többet ér bármilyen jutalomfalatnál. Majdnem.",
    "ratings": {
-    "Falánkság": 3,
-    "Sétakedv": 2,
-    "Csínytevés": 1,
+    "Falánkság": 5,
+    "Sétakedv": 1,
+    "Csínytevés": 4,
     "Bújós kedv": 1
    }
   },
@@ -266,88 +206,88 @@
    "sign": "Mérleg",
    "symbol": "♎",
    "dates": "szept. 23. – okt. 22.",
-   "text": "A Mérleg-corgi ma a béke követe: a macskával is megosztaná a helyét (majdnem). Ma a vizestál mellől is átfogó elemzést végez a lakás helyzetéről.",
-   "treat": "főtt csirkefalat",
+   "text": "A Mérleg-corgi ma a béke követe: a macskával is megosztaná a helyét (majdnem). Ma kiderül, hogy a rövid láb nem akadály: a kanapéra is feljut. Egy kis segítséggel.",
+   "treat": "uborkakarika",
    "activity": "pacsi-gyakorlás",
-   "tip": "Vigyázz a vacsorádra: ma különösen meggyőző a tekintete.",
+   "tip": "A fürdetést halaszd holnapra. Ma a csillagok ellene vannak.",
    "ratings": {
-    "Falánkság": 5,
-    "Sétakedv": 3,
-    "Csínytevés": 1,
-    "Bújós kedv": 4
+    "Falánkság": 4,
+    "Sétakedv": 4,
+    "Csínytevés": 2,
+    "Bújós kedv": 5
    }
   },
   {
    "sign": "Skorpió",
    "symbol": "♏",
    "dates": "okt. 23. – nov. 21.",
-   "text": "A Skorpió-corgi ma titokzatos: elásott valamit, és nem árulja el, mit. Ma a fürdetésről szóló pletykák szerencsére alaptalannak bizonyulnak.",
-   "treat": "főtt tojásdarabka",
-   "activity": "pocakvakarás",
-   "tip": "Rejts el egy jutalomfalatot – ma kiváló szimatoló napja van.",
+   "text": "A Skorpió-corgi ma rejtélyes hangulatban van. A fél pár zokni eltűnése nem véletlen. Ma egész popsiriszálva jön üdvözölni – ez lesz a nap legjobb pillanata.",
+   "treat": "uborkakarika",
+   "activity": "ablakon kinézés",
+   "tip": "Tartsd kéznél a labdát, ma bármikor szükség lehet rá.",
    "ratings": {
     "Falánkság": 4,
     "Sétakedv": 2,
-    "Csínytevés": 5,
-    "Bújós kedv": 4
+    "Csínytevés": 2,
+    "Bújós kedv": 2
    }
   },
   {
    "sign": "Nyilas",
    "symbol": "♐",
    "dates": "nov. 22. – dec. 21.",
-   "text": "A Nyilas-corgi ma kalandra vágyik: minden bokor mögött új világ vár. A Szaturnusz figyelmeztet: a kanapé díszpárnái ma veszélyben vannak.",
-   "treat": "sajtkocka",
-   "activity": "szimatséta",
-   "tip": "Ha sajtot eszel, ne az orra előtt tedd – vagy készülj az osztozkodásra.",
+   "text": "A Nyilas-corgi ma kalandra vágyik: minden bokor mögött új világ vár. Ma különösen fontos lesz neki, hogy pontosan a lábad előtt feküdjön, ahol a legjobban útban van.",
+   "treat": "görögdinnye-kocka (mag nélkül)",
+   "activity": "pacsi-gyakorlás",
+   "tip": "Ma hagyd, hogy ő válassza a séta útvonalát.",
    "ratings": {
     "Falánkság": 4,
-    "Sétakedv": 1,
-    "Csínytevés": 2,
-    "Bújós kedv": 3
+    "Sétakedv": 5,
+    "Csínytevés": 3,
+    "Bújós kedv": 2
    }
   },
   {
    "sign": "Bak",
    "symbol": "♑",
    "dates": "dec. 22. – jan. 19.",
-   "text": "A Bak-corgi ma minden családtagot összeterel a nappaliba. Kedvező nap a barátkozásra: a szomszéd kutyával ma végre megbeszélik a kerítés-ügyet.",
-   "treat": "jutalomfalat-morzsa",
-   "activity": "délutáni szundi",
-   "tip": "Dicsérd meg a füleit. Tudja, hogy szépek, de jólesik hallani.",
+   "text": "A Bak-corgi ma céltudatos. A cél: a hűtő. A Hold állása kedvez a pocakvakarásnak – legalább tíz percig.",
+   "treat": "brokkolirózsa (egy kicsi)",
+   "activity": "ablakon kinézés",
+   "tip": "Ma hagyd, hogy ő válassza a séta útvonalát.",
    "ratings": {
-    "Falánkság": 4,
-    "Sétakedv": 4,
-    "Csínytevés": 2,
-    "Bújós kedv": 4
+    "Falánkság": 3,
+    "Sétakedv": 5,
+    "Csínytevés": 1,
+    "Bújós kedv": 5
    }
   },
   {
    "sign": "Vízöntő",
    "symbol": "♒",
    "dates": "jan. 20. – febr. 18.",
-   "text": "A Vízöntő-corgi ma kreatív: a vizestál neki medence. Ma a rövid lábai hosszabbnak tűnnek. Csak a csillagállás miatt.",
-   "treat": "görögdinnye-kocka (mag nélkül)",
-   "activity": "ablakon kinézés",
-   "tip": "Fotózd le ma – különösen fotogén napja van.",
+   "text": "A Vízöntő-corgi ma kreatív: a vizestál neki medence. A nap folyamán legalább egyszer hangosan sóhajt, milyen nehéz az élet. Közben a legpuhább takarón fekszik.",
+   "treat": "rágócsont",
+   "activity": "kötélhúzás",
+   "tip": "Legyen ma egy kis plusz játékidő. Megérdemli. Mindig megérdemli.",
    "ratings": {
-    "Falánkság": 4,
-    "Sétakedv": 3,
-    "Csínytevés": 3,
-    "Bújós kedv": 5
+    "Falánkság": 5,
+    "Sétakedv": 2,
+    "Csínytevés": 1,
+    "Bújós kedv": 4
    }
   },
   {
    "sign": "Halak",
    "symbol": "♓",
    "dates": "febr. 19. – márc. 20.",
-   "text": "A Halak-corgi ma együttérző: ha szomorú vagy, rád fekszik mind a tizenkét kilójával. Ma különösen fontos lesz neki, hogy pontosan a lábad előtt feküdjön, ahol a legjobban útban van.",
-   "treat": "almaszelet (mag nélkül)",
+   "text": "A Halak-corgi ma együttérző: ha szomorú vagy, rád fekszik mind a tizenkét kilójával. Ma a rövid lábai hosszabbnak tűnnek. Csak a csillagállás miatt.",
+   "treat": "főtt pulykafalat",
    "activity": "délutáni szundi",
-   "tip": "Ha sajtot eszel, ne az orra előtt tedd – vagy készülj az osztozkodásra.",
+   "tip": "Legyen ma egy kis plusz játékidő. Megérdemli. Mindig megérdemli.",
    "ratings": {
-    "Falánkság": 3,
-    "Sétakedv": 1,
+    "Falánkság": 4,
+    "Sétakedv": 4,
     "Csínytevés": 1,
     "Bújós kedv": 4
    }
@@ -355,31 +295,31 @@
  ],
  "bread": [
   {
-   "file": "data/img/2026-12-12-kenyer1.jpg",
+   "file": "data/img/2026-12-13-kenyer1.jpg",
    "corgi": false,
-   "author": "CallMeBarcode",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Sephardic_Rose-Encrusted_Challah.jpg",
-   "zx": 59,
-   "zy": 70
+   "author": "Rakoon",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:20260213_Challah.jpg",
+   "zx": 57,
+   "zy": 63
   },
   {
-   "file": "data/img/2026-12-12-kenyer2.jpg",
+   "file": "data/img/2026-12-13-kenyer2.jpg",
    "corgi": false,
-   "author": "Thomas Bresson",
-   "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2018-02-12_07-47-16_moisissure-brioche-36f.jpg",
-   "zx": 47,
-   "zy": 55
+   "author": "Alan Stanton",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Let_Them_Eat_Brioche.jpg",
+   "zx": 36,
+   "zy": 64
   },
   {
-   "file": "data/img/2026-12-12-kenyer3.jpg",
+   "file": "data/img/2026-12-13-kenyer3.jpg",
    "corgi": false,
    "author": "Farid mernissi",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Navire_CHALLAH_%C3%A0_quai_au_port.jpg",
-   "zx": 59,
-   "zy": 62
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Navire_CHALLAH_au_port_(2).jpg",
+   "zx": 50,
+   "zy": 59
   }
  ]
 }
