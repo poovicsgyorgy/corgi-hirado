@@ -1,8 +1,20 @@
 {
- "date": "2026-12-24",
- "generated_at": "2026-12-24T05:41+01:00",
- "count": 14,
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T05:41+01:00",
+ "count": 12,
  "articles": [
+  {
+   "title": "Merced honors Brandi — the No. 1 Pembroke Welsh Corgi",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONmszMEhKcFZRZ0dFRlB2M0ViVnNJallkdHRhQ2FFQ0Ixb3RldUtCZnlJZXdMRlFpbXlrNFRlM1kySFhGVDdjaURmQVZ5dlM0MHVSdklvcGNIYm54UWc4cjV1WF95cUlUWGhTN0V6NGsxbC1xWUtvYTkwQlFWNU9zZDhLSHU3N1JD?oc=5",
+   "source": "Merced County Times",
+   "published": "2026-12-24T17:27:34+00:00",
+   "image": "",
+   "lang": "en",
+   "title_hu": "A Merced tiszteli Brandit – az 1. számú Pembroke Welsh Corgit",
+   "summary_hu": "",
+   "category": "Corgi hírek"
+  },
   {
    "title": "Carrera de corgis sorprende en el medio tiempo del State Farm Stadium",
    "summary": "",
@@ -24,6 +36,18 @@
    "image": "",
    "lang": "en",
    "title_hu": "A corgik a karácsonyi pulóverben élvezik a londoni sétát...",
+   "summary_hu": "",
+   "category": "Corgi hírek"
+  },
+  {
+   "title": "Un Natale da Corgi su La5",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCN1NxS2V5aHlNNlZpbkc4R0FqdVplTndpQXJwT3FoN1ZLQllhU2VzWlBsQXVjUDYtUDJfUUV3WklJZ2pNcExaWHFwMllHVENLWTV1eFdLZzVxYzR6REtkZUswRlBiUE9BWHM1Rm11STBuUHBiQ2lwRlB5aFVVQTA?oc=5",
+   "source": "Quotidiano Nazionale",
+   "published": "2026-12-23T22:17:21+00:00",
+   "image": "",
+   "lang": "it",
+   "title_hu": "Corgi karácsony a La5-ön",
    "summary_hu": "",
    "category": "Corgi hírek"
   },
@@ -52,28 +76,64 @@
    "category": "Események"
   },
   {
-   "title": "Un Natale da Corgi su La5",
+   "title": "TIMELESS TAILS: Meet Charlie, a blind corgi mix in need of a forever home!",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYWZyZTBzQ1hVWVhlVUliaUdsdFBnWWMyM0ZvSGY3WkZ1WTRNbE1tdkRSZnhVMDNEVS1xX0MtTVRkRlU4Rk1ta2FaU0x0WDkta1RZMnJCQXlsVlhwMXk3T2tCWFVlRTA4bF9GdlhRQmk3bTZZem05aGdpNE4tOEk?oc=5",
-   "source": "Quotidiano Nazionale",
-   "published": "2026-12-23T21:57:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS2NWZ0ZCamx6Mm5lbmtDVmZfR3diZXlCeVNodTJqWXRfakY3VFVibFl0a0VibkZYY1RWendxcUU1S0d1NGh1WlhnQkpMWUdYTVJfQ3c2bkhmNmxONHRFeC1aVGdWQWhLY1NJYU5zNmNEeHUxN0k5TTZJaU1mS0R5X0lOdXU0MTAzNUdOYVFUSVFGRmxsVVBvMnR6UFB5bjlabEE?oc=5",
+   "source": "KSNV",
+   "published": "2026-12-23T18:07:37+00:00",
    "image": "",
-   "lang": "it",
-   "title_hu": "Corgi karácsony a La5-ön",
+   "lang": "en",
+   "title_hu": "IDŐTLEN FAROK: Ismerje meg Charlie-t, a vak corgi keveréket, akinek örök otthonra van szüksége!",
    "summary_hu": "",
    "category": "Corgi hírek"
   },
   {
-   "title": "▶️ Clueless Night - The Masked Singer: Queen Corgi Full Performance Of Unstoppable",
+   "title": "It's a big day for a corgi on the move! 🐶 Sometimes a walk just feels like an adventure, and this little guy is ready for it.",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44Y1NOOTVzRVo0X2FvbFVRZTBYcXR1WmdlOEtEOU1pOEFDRGE2U3BPOHoyMWN1MzdxbHhUYm0ta21hbjdORnQydUU5Q1pvVG1qNHc?oc=5",
-   "source": "IMDb",
-   "published": "2026-12-23T13:38:41+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOaE5RU3NHd21NNjBFMDBiWHJlRC1tdDJUQ3B3TXlqV0NPSTRWRlRzUlQwcVFYcU1YQW1nb1hpMURhRmJpazVySmZBSVZJYTJWeDhIblVpUmNfSjdmWHJIZjFSV2UyeUgzUjJXX3FDVDBpWjBjR0Ribk01d3lVbzJHa1FBSnN5X1c3Z3dobzl1cWdrM29wQ1d6endEZ1BVTGw0TWI1d2FFeGlfNTNNaWNRbGozWEJneFpqYTFXVzQzc2pra2JQa09weEZLWGR6azIxTUxPWVJpdUZPb2JCdVBsZXRLdzAza0R1S1U1cUNneWk2aHFPMFVBV1RpZ0VfRkItd0s1ZzZIczFXQkhCdWpv?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "published": "2026-12-23T17:49:47+00:00",
    "image": "",
    "lang": "en",
-   "title_hu": "▶️ Clueless Night – Az álarcos énekes: Queen Corgi teljes előadása az Unstoppable",
+   "title_hu": "Nagy nap ez egy mozgásban lévő corgi számára! 🐶 Néha egy séta egyszerűen kalandnak tűnik, és ez a kis srác készen áll rá.",
    "summary_hu": "",
-   "category": "Királyi corgik"
+   "category": "Corgi hírek"
+  },
+  {
+   "title": "EQW Interaktive Aktienkurve | Corgi Bloomberg 500 Equal Weigh Aktie",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsS09Lb3RjSHlfbzkxQzFQc1dkSFdlaE9HakRscklJOXBXMnZsZXZyWW9mRm1PQklTVG9YZ0l3UkxWcW51UVBQR2NwRWszVVVF?oc=5",
+   "source": "Yahoo! Finanzen Deutschland",
+   "published": "2026-12-23T15:23:51+00:00",
+   "image": "",
+   "lang": "de",
+   "title_hu": "EQW interaktív részvénydiagram | Corgi Bloomberg 500 Equal Weight Stock",
+   "summary_hu": "",
+   "category": "Corgi hírek"
+  },
+  {
+   "title": "過去5年の四本値推移 Ｃｏｒｇｉ Ｂｌｏｏｍｂｅｒｇ ５００ ＥＴＦ[FIV/Corgi FIV]日経会社情報DIGITAL",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DVjkxUzJ4Z2hkSlFSaFhMSHN2RFJBbWVIVzVGdFNQNVp0bG5iT3NVWHBhVkx2RzBWVDZrR1BDMUxUaFFmR3hPX1oteTRoWUYyTDNyOUZ4Z1RPVURnckhaYms1Z093anFO?oc=5",
+   "source": "日本経済新聞",
+   "published": "2026-12-23T07:10:00+00:00",
+   "image": "",
+   "lang": "ja",
+   "title_hu": "Négy ártrend az elmúlt 5 évben Corgi Bloomberg 500 ETF [FIV/Corgi FIV] Nikkei Céginformációk DIGITAL",
+   "summary_hu": "",
+   "category": "Corgi hírek"
+  },
+  {
+   "title": "Ｃｏｒｇｉ Ｂｌｏｏｍｂｅｒｇ Ｕ．Ｓ． Ｍｉｄ Ｃａｐ ＥＴＦ 株価[MCA/Corgi MCA]最新ニュース 日経会社情報DIGITAL",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTeGZyRERfTzExZi1aNXozeXdGenNmWlRrX0RTNG1fNVBFWXJ1bkxyWHZJUi1SNDhXZzNtVk10NHFqM2Z1T214aUotQTR1ZVRhRnFHWA?oc=5",
+   "source": "日本経済新聞",
+   "published": "2026-12-23T07:10:00+00:00",
+   "image": "",
+   "lang": "ja",
+   "title_hu": "Corgi Bloomberg U. S. Mid Cap ETF részvényárfolyam [MCA/Corgi MCA] Legfrissebb hírek Nikkei céginformációk DIGITAL",
+   "summary_hu": "",
+   "category": "Corgi hírek"
   },
   {
    "title": "Las tiernas imágenes del desfile de corgis en Inglaterra",
@@ -86,99 +146,15 @@
    "title_hu": "Az angliai corgi felvonulás gyengéd képei",
    "summary_hu": "",
    "category": "Események"
-  },
-  {
-   "title": "Queen Elizabeth Owned More Than 30 Corgis During Her Reign. It All Started With Susan, a Gift for Her 18th Birthday in 1944",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPM1RZWWpJeVZxZGhkem5tQ2xCUm40OUtCUl9aMkFTNnViZHFDdW1oaWo3UFUyS1Zib0hYMlpJX0taSmFXbW5DM0NyeGFQV0tuV21KTW5LZ0lGaWVOak5MZm03UU1OMXVJbndWY1pYWmxSWjFVMTlkbmdidWMtamtEVFlHdXd4TVR4VDJwa3ByYTFJYWtJdkZEbVh0WjFMQjBUODhGQ0xkUFNvZUhVQmpRMTFrSWFnQzV3aU52R1pYMjQ0S1hBVEltQkNzQ2R6QWFvNUhpOFBRT2xfSS1xZjM1bjRjcTdrY01xN2hLN3R6dDJyM09pY2doTjFPaw?oc=5",
-   "source": "Grazia",
-   "published": "2026-12-23T03:29:29+00:00",
-   "image": "",
-   "lang": "en",
-   "title_hu": "Erzsébet királynő több mint 30 corgit birtokolt uralkodása alatt. Minden Susannal kezdődött, 1944-ben, 18. születésnapjára",
-   "summary_hu": "",
-   "category": "Királyi corgik"
-  },
-  {
-   "title": "TIMELESS TAILS: Meet Charlie, a blind corgi mix in need of a forever home!",
-   "summary": "Charlie is a sweet, 7-year old Cardigan Welsh Corgi mix that weighs 43 lbs, looking for his forever home! This medium-sized bumper car boy is very soft with a beautiful white and tan coat. Nevada SPCA ...",
-   "link": "https://news3lv.com/news/arc/timeless-tails-meet-charlie-a-blind-corgi-mix-in-need-of-a-forever-home",
-   "source": "KSNV News 3 Las Vegas",
-   "published": "2026-12-23T01:57:00+00:00",
-   "image": "http://www.bing.com/th?id=ONUT.pb7qNUr0A1Sw1KecNfYNhg&pid=News",
-   "lang": "en",
-   "title_hu": "IDŐTLEN FAROK: Ismerje meg Charlie-t, a vak corgi keveréket, akinek örök otthonra van szüksége!",
-   "summary_hu": "Charlie egy édes, 7 éves Cardigan Welsh Corgi keverék, aki 43 fontot nyom, örök otthonát keresi! Ez a közepes méretű lökhárítós autós fiú nagyon puha, gyönyörű fehér és barna kabáttal. Nevada SPCA...",
-   "category": "Corgi hírek"
-  },
-  {
-   "title": "Verspielter Corgi spielt mit einem kleinen Jungen Ball",
-   "summary": "Ein niedlicher Corgi erlebt draußen einen verspielten Moment mit einem kleinen Jungen in einer leuchtend roten Jacke. Auf einem gepflasterten Weg beobachtet der Hund das Kind aufmerksam, während ein k ...",
-   "link": "https://www.msn.com/de-ch/nachrichten/other/verspielter-corgi-spielt-mit-einem-kleinen-jungen-ball/vi-AA2kb2kj",
-   "source": "SatisVid via MSN",
-   "published": "2026-12-22T22:00:59+00:00",
-   "image": "http://www.bing.com/th?id=ONUT.dZ82nOx9UGyUd_p9Zzf7dA&pid=News",
-   "lang": "de",
-   "title_hu": "Játékos Corgi labdázik egy kisfiúval",
-   "summary_hu": "Egy aranyos corgi játékos pillanatokat tölt kint egy élénkpiros kabátos kisfiúval. A kikövezett ösvényen a kutya figyelmesen figyeli a gyereket, miközben egy k...",
-   "category": "Corgi hírek"
-  },
-  {
-   "title": "過去5年の四本値推移 Ｃｏｒｇｉ Ｂｌｏｏｍｂｅｒｇ Ｕ．Ｓ． Ｍｉｄ Ｃａｐ ＥＴＦ[MCA/Corgi MCA]日経会社情報DIGITAL",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55anhjUGVBLVRsbTlnQzl1aHl4UDJuZWFPMmtieEIzVS0zTV95bWRJR1FaSy1naGQ2b0xmSEVpYlh4OXZJY2ZkZjVQQmJzdWNiRW5yTGJhUnZMRldGTkFDM0xjSllyaFBN?oc=5",
-   "source": "日本経済新聞",
-   "published": "2026-12-22T07:10:00+00:00",
-   "image": "",
-   "lang": "ja",
-   "title_hu": "Négy ártrend az elmúlt öt évben Corgi Bloomberg U. S. Mid Cap ETF [MCA/Corgi MCA] Nikkei Céginformációk DIGITAL",
-   "summary_hu": "",
-   "category": "Corgi hírek"
-  },
-  {
-   "title": "Ｃｏｒｇｉ Ｂｌｏｏｍｂｅｒｇ ５００ Ｖａｌｕｅ ＥＴＦ 株価[FIVV/Corgi FIVV]最新ニュース 日経会社情報DIGITAL",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92S0xCWlFMZFFOTGhKUXItQVRjSnNCcEl6QzdMejc5VS00bDBSOGkyTWVabExCOW1OUXp4b3JJZVhyd05IdUxjN2txNmhIVU90aDhsY1Jn?oc=5",
-   "source": "日本経済新聞",
-   "published": "2026-12-22T07:10:00+00:00",
-   "image": "",
-   "lang": "ja",
-   "title_hu": "Corgi Bloomberg 500 Value ETF részvényárfolyam [FIVV/Corgi FIVV] Legfrissebb hírek Nikkei céginformációk DIGITAL",
-   "summary_hu": "",
-   "category": "Corgi hírek"
-  },
-  {
-   "title": "チャート Ｃｏｒｇｉ Ｂｌｏｏｍｂｅｒｇ ３０００ ＥＴＦ[OOOO/Corgi OOOO]日経会社情報DIGITAL",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4UHZlSXJYRmowQjhramxqUEV0T1Z2M1ZqTmxPVS0wM3hfVktnOHl1LUxjQTNMVC1MaVJYY1kxcVEzdjVubW9MeHlPNnc4QkF1bTFrYlNzMlpza1Q2b3c?oc=5",
-   "source": "日本経済新聞",
-   "published": "2026-12-22T07:10:00+00:00",
-   "image": "",
-   "lang": "ja",
-   "title_hu": "Diagram Corgi Bloomberg 3000 ETF [OOOO/Corgi OOOO] Nikkei Vállalati információk DIGITAL",
-   "summary_hu": "",
-   "category": "Corgi hírek"
-  },
-  {
-   "title": "Corgi Named Y Combinator's 18th Most Valuable Private Company",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZDdHRENjZDJ6dGpLVGVSeFJ4eE05NW5PUjdKZnJLWUdJYV9hZ0V0MmJoVmV3ekozZ24xcDMzOU1zN3htcTRqRmVsSm1MbUF5a2Qwal8zdXM4Z3BtNTRvcDF1VEdmZU9lSjRVUy1kcUdpMGVYZVVpV2hpZE1SSUtpQl9TLVZ4dm5xeWN5cF9rckE5azRRdnBWVDNZckU3ZE5ReHBPT2ZJRTVSc0M1MUVNZW90ZVhQREIzaFE?oc=5",
-   "source": "StreetInsider",
-   "published": "2026-12-22T04:58:48+00:00",
-   "image": "",
-   "lang": "en",
-   "title_hu": "A Corgi az Y Combinator 18. legértékesebb magánvállalata lett",
-   "summary_hu": "",
-   "category": "Corgi hírek"
   }
  ],
  "quiz": [
   {
-   "date": "2025-02",
-   "region": "Világ",
-   "title_hu": "Kertészetben „dolgozik” egy corgi Salzburgban: ő köszönti a vásárlókat",
-   "summary_hu": "A Otis nevű kutya reggelente végigjárja a palántasorokat. A törzsvásárlók külön jutalomfalatot hoznak neki.",
-   "explanation": "Ilyen kertészeti corgiról nem írtak.",
+   "date": "2016-01",
+   "region": "Magyarország",
+   "title_hu": "Egy Sajtos nevű corgi a kecskeméti könyvtár „olvasókutyája” lett",
+   "summary_hu": "A program során a gyerekek hangosan olvasnak fel a kutyának. A könyvtárosok szerint így bátrabban olvasnak.",
+   "explanation": "Ilyen könyvtári programról nem jelent meg hír.",
    "source": "",
    "link": "",
    "title_orig": "",
@@ -186,45 +162,45 @@
    "id": 0
   },
   {
-   "date": "2025-11",
+   "date": "2020-08",
    "region": "Világ",
-   "title_hu": "Meglepő, ki gondozza most II. Erzsébet királynő imádott corgijait",
-   "title_orig": "",
+   "title_hu": "Fogalmam sem volt, hogy a corgik hosszú farokkal születnek, és nem lehetek az egyetlen",
+   "title_orig": "I Had No Idea Corgis Are Born With Long Tails And I Can't Be The Only One",
    "summary_hu": "",
-   "source": "nlc",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN3M2TWI3elZzWFdyNzh4aHhySTRUYnpNV0dpaktwOThxdkk3X2I3RmNkdEtTeGZuWHJPZUliX1NNVm8yMmw5UXFfc0VTNExRckxwUUwzNUV0eEhBSF9vZk1peVlRVjRENThtemdVWEQyZWRHbWJTX1ZZbU5xVkcyZzNR?oc=5",
+   "source": "BuzzFeed",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSNERYbGpnWWppY2g5VHpfei1EOFNSNTRJMGtFUGZqSnJRWWNFYWtFRzRSbGFRUnlKeElqMzJadExQcjZCU01nV191eDBFOGVlVkVSNWNVMmJVWWFhNklBcVNZVFBQOElZNG5GMVRDUjg?oc=5",
    "fake": false,
    "id": 1
   },
   {
-   "date": "2013-11",
+   "date": "2026-04",
    "region": "Világ",
-   "title_hu": "Hat Perc Corgi Kölykök Fut Egy Kamera Lassított Mozgásban",
-   "title_orig": "Six Minutes Of Corgi Puppies Running At A Camera In Slow Motion",
+   "title_hu": "Anya megörökíti a gyerekek reakcióit, amint felfedi, hogy örökbefogadják a mentőcorgit",
+   "title_orig": "Mom Captures Kids’ Reactions As She Reveals They’re Adopting Rescue Corgi",
    "summary_hu": "",
-   "source": "BuzzFeed",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTWtfNWFfWTNKMzIzS0Fic19RSGk5VmZZX0JScXR5ejcxakJlVkVmVHVVX2RDMGhoVFJmZUJzUGNfeXFBZEJmcVFHTU94SFVYQktOQmdDN0ZOTGtiQTZnQXh2ZGhza2FpT1hpWjhYMVptaHEwd1hIaEdfUDZSYXNlRlBwdXB3WWdrSGpLYWZZUlB6MW95eFpj?oc=5",
+   "source": "Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLVJ4UWdkY2R4Njd3Q18wMWtWNlp1R01fWFVBZG5TNnNmbV9XQkhNMlBTa3NNU0luVXk4TmNaMUpaZDZmbVQ5cGJNSkI2cnNOZmtCSm5jTEVyUXp2akJoZGZoQ0xpaEhDVjA0VkZkMEw1VC1IYTFBb1hJalh5QUJrNmZuQ1hacjVaNVdDZXBTUEJ0OXdWQlE?oc=5",
    "fake": false,
    "id": 2
   }
  ],
  "images": [
   {
-   "file": "data/img/2026-12-24-1.jpg",
+   "file": "data/img/2026-12-25-1.jpg",
    "grid": 4,
    "author": "Dog CEO / Stanford Dogs",
    "license": "kutatási adatbázis",
    "page": "https://dog.ceo"
   },
   {
-   "file": "data/img/2026-12-24-2.jpg",
+   "file": "data/img/2026-12-25-2.jpg",
    "grid": 6,
    "author": "Dog CEO / Stanford Dogs",
    "license": "kutatási adatbázis",
    "page": "https://dog.ceo"
   },
   {
-   "file": "data/img/2026-12-24-3.jpg",
+   "file": "data/img/2026-12-25-3.jpg",
    "grid": 12,
    "author": "Dog CEO / Stanford Dogs",
    "license": "kutatási adatbázis",
@@ -236,44 +212,44 @@
    "sign": "Kos",
    "symbol": "♈",
    "dates": "márc. 21. – ápr. 19.",
-   "text": "Ma a Kos-corgi úgy érzi, ő vezeti a falkát. A falka te vagy. Ma a szél felborzolja a bundáját. Ettől csak még cukibb lesz.",
-   "treat": "almaszelet (mag nélkül)",
-   "activity": "plüssmentés",
-   "tip": "A zoknikat ma tedd biztonságos magasságba.",
+   "text": "A Kos-corgi energiája ma a csúcson van: a postás már előre fél. Vigyázat: a porszívó ma is előbújhat a szekrényből.",
+   "treat": "uborkakarika",
+   "activity": "kötélhúzás",
+   "tip": "Ma tanítsd meg egy új trükkre – fogékony napja van.",
    "ratings": {
-    "Falánkság": 4,
+    "Falánkság": 3,
     "Sétakedv": 5,
-    "Csínytevés": 4,
-    "Bújós kedv": 1
+    "Csínytevés": 5,
+    "Bújós kedv": 5
    }
   },
   {
    "sign": "Bika",
    "symbol": "♉",
    "dates": "ápr. 20. – máj. 20.",
-   "text": "A Bika-corgi ma rendíthetetlen – különösen, ha a vacsoráról van szó. A nap folyamán legalább egyszer hangosan sóhajt, milyen nehéz az élet. Közben a legpuhább takarón fekszik.",
-   "treat": "egy szem áfonya",
-   "activity": "plüssmentés",
-   "tip": "Ma hagyd, hogy ő válassza a séta útvonalát.",
+   "text": "A Bika-corgi ma rendíthetetlen – különösen, ha a vacsoráról van szó. Ma ismét rájön, hogy a farkát nem éri el. Nem adja fel.",
+   "treat": "főtt tojásdarabka",
+   "activity": "bújócska a takaró alatt",
+   "tip": "Vigyázz a vacsorádra: ma különösen meggyőző a tekintete.",
    "ratings": {
-    "Falánkság": 4,
-    "Sétakedv": 3,
-    "Csínytevés": 5,
-    "Bújós kedv": 3
+    "Falánkság": 5,
+    "Sétakedv": 5,
+    "Csínytevés": 3,
+    "Bújós kedv": 5
    }
   },
   {
    "sign": "Ikrek",
    "symbol": "♊",
    "dates": "máj. 21. – jún. 20.",
-   "text": "Az Ikrek-corgi ma két dolgot akar egyszerre: aludni és játszani. A csillagok szerint ma elkapja azt a legyet. Vagy legalábbis nagyon közel kerül hozzá.",
-   "treat": "sárgarépa",
-   "activity": "fülvakargatás",
-   "tip": "Ma egy ölelés többet ér bármilyen jutalomfalatnál. Majdnem.",
+   "text": "Az Ikrek-corgi ma két dolgot akar egyszerre: aludni és játszani. Egy váratlan mókus felbukkanása ma mindent megváltoztat.",
+   "treat": "főtt csirkefalat",
+   "activity": "kötélhúzás",
+   "tip": "Egy extra sétakör ma csodákra képes.",
    "ratings": {
-    "Falánkság": 5,
-    "Sétakedv": 5,
-    "Csínytevés": 4,
+    "Falánkság": 3,
+    "Sétakedv": 3,
+    "Csínytevés": 1,
     "Bújós kedv": 5
    }
   },
@@ -281,59 +257,59 @@
    "sign": "Rák",
    "symbol": "♋",
    "dates": "jún. 21. – júl. 22.",
-   "text": "A Rák-corgi ma fészket rak a frissen mosott ruhákból. Ma a fürdetésről szóló pletykák szerencsére alaptalannak bizonyulnak.",
-   "treat": "főtt tojásdarabka",
-   "activity": "kincskeresés jutalomfalattal",
-   "tip": "Egy extra sétakör ma csodákra képes.",
+   "text": "A Rák-corgi ma fészket rak a frissen mosott ruhákból. Egy idegen ma megsimogatja, és örök barátság születik. Legalább öt percre.",
+   "treat": "brokkolirózsa (egy kicsi)",
+   "activity": "napozás",
+   "tip": "Ma egy ölelés többet ér bármilyen jutalomfalatnál. Majdnem.",
    "ratings": {
-    "Falánkság": 4,
-    "Sétakedv": 1,
+    "Falánkság": 5,
+    "Sétakedv": 2,
     "Csínytevés": 5,
-    "Bújós kedv": 3
+    "Bújós kedv": 2
    }
   },
   {
    "sign": "Oroszlán",
    "symbol": "♌",
    "dates": "júl. 23. – aug. 22.",
-   "text": "Az Oroszlán-corgi ma tapsot vár minden egyes „ül” után. A Hold állása kedvez a pocakvakarásnak – legalább tíz percig.",
-   "treat": "almaszelet (mag nélkül)",
-   "activity": "pocakvakarás",
-   "tip": "Fotózd le ma – különösen fotogén napja van.",
+   "text": "Az Oroszlán-corgi ma tudja, hogy ő a környék legszebbje. Igaza van. Egy rejtélyes hang ma a fülét is felállítja – mindkettőt, egyszerre, teljes magasságban.",
+   "treat": "sütőtökkocka",
+   "activity": "terelés (lehetőleg nem a szomszéd gyerekeit)",
+   "tip": "Ma tanítsd meg egy új trükkre – fogékony napja van.",
    "ratings": {
     "Falánkság": 4,
-    "Sétakedv": 5,
-    "Csínytevés": 4,
-    "Bújós kedv": 4
+    "Sétakedv": 4,
+    "Csínytevés": 3,
+    "Bújós kedv": 1
    }
   },
   {
    "sign": "Szűz",
    "symbol": "♍",
    "dates": "aug. 23. – szept. 22.",
-   "text": "A Szűz-corgi ma alaposan ellenőrzi a tál tisztaságát. Nyalással. Ma úgy tesz, mintha nem hallaná a nevét. A „sajt” szót viszont a ház másik végéből is meghallja.",
-   "treat": "főtt csirkefalat",
-   "activity": "plüssmentés",
-   "tip": "Ma kérj tőle dupla adag puszit – bőkezű napja van.",
+   "text": "A Szűz-corgi ma rendet rak: minden játékát a te ágyadba hordja. Ma minden csöngetésre úgy reagál, mintha királyi látogató érkezne.",
+   "treat": "sütőtökkocka",
+   "activity": "pacsi-gyakorlás",
+   "tip": "Ma hagyd, hogy ő válassza a séta útvonalát.",
    "ratings": {
     "Falánkság": 3,
-    "Sétakedv": 5,
-    "Csínytevés": 5,
-    "Bújós kedv": 2
+    "Sétakedv": 3,
+    "Csínytevés": 2,
+    "Bújós kedv": 3
    }
   },
   {
    "sign": "Mérleg",
    "symbol": "♎",
    "dates": "szept. 23. – okt. 22.",
-   "text": "A Mérleg-corgi ma mindenkinek egyformán osztja a puszit. Délután leheveredik egy napfoltba, és addig nem mozdul, amíg a nap tovább nem vándorol.",
+   "text": "A Mérleg-corgi ma a béke követe: a macskával is megosztaná a helyét (majdnem). Ma úgy tesz, mintha nem hallaná a nevét. A „sajt” szót viszont a ház másik végéből is meghallja.",
    "treat": "rágócsont",
-   "activity": "napozás",
-   "tip": "Legyen ma egy kis plusz játékidő. Megérdemli. Mindig megérdemli.",
+   "activity": "bújócska a takaró alatt",
+   "tip": "Nézzetek ki együtt az ablakon egy kicsit. Fontos megbeszélnivalótok van.",
    "ratings": {
     "Falánkság": 4,
-    "Sétakedv": 3,
-    "Csínytevés": 3,
+    "Sétakedv": 5,
+    "Csínytevés": 5,
     "Bújós kedv": 1
    }
   },
@@ -341,44 +317,44 @@
    "sign": "Skorpió",
    "symbol": "♏",
    "dates": "okt. 23. – nov. 21.",
-   "text": "A Skorpió-corgi ma titokzatos: elásott valamit, és nem árulja el, mit. A Jupiter szerencsét hoz: valami ma leesik az asztalról.",
-   "treat": "sütőtökkocka",
-   "activity": "szimatséta",
-   "tip": "Fotózd le ma – különösen fotogén napja van.",
+   "text": "A Skorpió-corgi ma átható tekintettel figyel – főleg, amikor eszel. Ma egész popsiriszálva jön üdvözölni – ez lesz a nap legjobb pillanata.",
+   "treat": "almaszelet (mag nélkül)",
+   "activity": "napozás",
+   "tip": "A fürdetést halaszd holnapra. Ma a csillagok ellene vannak.",
    "ratings": {
-    "Falánkság": 3,
-    "Sétakedv": 2,
-    "Csínytevés": 5,
-    "Bújós kedv": 2
+    "Falánkság": 4,
+    "Sétakedv": 1,
+    "Csínytevés": 2,
+    "Bújós kedv": 5
    }
   },
   {
    "sign": "Nyilas",
    "symbol": "♐",
    "dates": "nov. 22. – dec. 21.",
-   "text": "A Nyilas-corgi ma kalandra vágyik: minden bokor mögött új világ vár. Ma nagyon sokat néz majd rád a nagy, barna szemeivel. Ennek nem lehet ellenállni.",
+   "text": "A Nyilas-corgi ma kalandra vágyik: minden bokor mögött új világ vár. Ma a szél felborzolja a bundáját. Ettől csak még cukibb lesz.",
    "treat": "főtt pulykafalat",
-   "activity": "délutáni szundi",
-   "tip": "Rejts el egy jutalomfalatot – ma kiváló szimatoló napja van.",
+   "activity": "zoomie a kertben",
+   "tip": "Ma hagyd, hogy ő válassza a séta útvonalát.",
    "ratings": {
     "Falánkság": 5,
-    "Sétakedv": 3,
-    "Csínytevés": 2,
-    "Bújós kedv": 3
+    "Sétakedv": 5,
+    "Csínytevés": 4,
+    "Bújós kedv": 2
    }
   },
   {
    "sign": "Bak",
    "symbol": "♑",
    "dates": "dec. 22. – jan. 19.",
-   "text": "A Bak-corgi ma komoly és szorgalmas: a terelést nagyon komolyan veszi. Ma a lépcső lesz a legnagyobb ellenfele, de diadalt arat.",
-   "treat": "főtt pulykafalat",
-   "activity": "plüssmentés",
-   "tip": "Ma hagyd, hogy ő válassza a séta útvonalát.",
+   "text": "A Bak-corgi ma minden családtagot összeterel a nappaliba. Ma nagyon sokat néz majd rád a nagy, barna szemeivel. Ennek nem lehet ellenállni.",
+   "treat": "főtt tojásdarabka",
+   "activity": "terelés (lehetőleg nem a szomszéd gyerekeit)",
+   "tip": "Ma tanítsd meg egy új trükkre – fogékony napja van.",
    "ratings": {
     "Falánkság": 4,
-    "Sétakedv": 3,
-    "Csínytevés": 5,
+    "Sétakedv": 4,
+    "Csínytevés": 4,
     "Bújós kedv": 5
    }
   },
@@ -386,60 +362,60 @@
    "sign": "Vízöntő",
    "symbol": "♒",
    "dates": "jan. 20. – febr. 18.",
-   "text": "A Vízöntő-corgi ma kreatív: a vizestál neki medence. Ma minden „séta” szóra felugrik – akkor is, ha csak betűzöd.",
-   "treat": "sárgarépa",
-   "activity": "bújócska a takaró alatt",
-   "tip": "Dicsérd meg a füleit. Tudja, hogy szépek, de jólesik hallani.",
+   "text": "A Vízöntő-corgi ma kreatív: a vizestál neki medence. Ma a vizestál mellől is átfogó elemzést végez a lakás helyzetéről.",
+   "treat": "főtt pulykafalat",
+   "activity": "ablakon kinézés",
+   "tip": "Ma egy ölelés többet ér bármilyen jutalomfalatnál. Majdnem.",
    "ratings": {
     "Falánkság": 3,
     "Sétakedv": 2,
-    "Csínytevés": 4,
-    "Bújós kedv": 3
+    "Csínytevés": 2,
+    "Bújós kedv": 5
    }
   },
   {
    "sign": "Halak",
    "symbol": "♓",
    "dates": "febr. 19. – márc. 20.",
-   "text": "A Halak-corgi ma álmodozó: a mancsai álmában is futnak. Ma a vizestál mellől is átfogó elemzést végez a lakás helyzetéről.",
-   "treat": "egy szem áfonya",
-   "activity": "pocakvakarás",
-   "tip": "Dicsérd meg a füleit. Tudja, hogy szépek, de jólesik hallani.",
+   "text": "A Halak-corgi ma álmodozó: a mancsai álmában is futnak. Ma titkos küldetésen vesz részt: megtalálni a konyha utolsó morzsáját.",
+   "treat": "zöldbabszál",
+   "activity": "napozás",
+   "tip": "A fürdetést halaszd holnapra. Ma a csillagok ellene vannak.",
    "ratings": {
-    "Falánkság": 3,
-    "Sétakedv": 1,
-    "Csínytevés": 3,
-    "Bújós kedv": 2
+    "Falánkság": 4,
+    "Sétakedv": 3,
+    "Csínytevés": 1,
+    "Bújós kedv": 1
    }
   }
  ],
  "bread": [
   {
-   "file": "data/img/2026-12-24-kenyer1.jpg",
+   "file": "data/img/2026-12-25-kenyer1.jpg",
    "corgi": false,
-   "author": "loppear",
-   "license": "CC BY 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Pullman_loaf.jpg",
-   "zx": 50,
-   "zy": 68
+   "author": "Midori",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Danish_bread_Bali.JPG",
+   "zx": 41,
+   "zy": 55
   },
   {
-   "file": "data/img/2026-12-24-kenyer2.jpg",
+   "file": "data/img/2026-12-25-kenyer2.jpg",
    "corgi": false,
-   "author": "Do An Ngon Qua",
+   "author": "Andy Li",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_p%C3%A9pito_-_Paintati_%26_Paintata,_Caen_2025-03-26.jpg",
+   "zx": 52,
+   "zy": 44
+  },
+  {
+   "file": "data/img/2026-12-25-kenyer3.jpg",
+   "corgi": false,
+   "author": "Thamizhpparithi Maari",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Compleat_Wheat_Sourdough_B%C3%A2tard.jpg",
-   "zx": 44,
-   "zy": 68
-  },
-  {
-   "file": "data/img/2026-12-24-kenyer3.jpg",
-   "corgi": false,
-   "author": "Jim Champion from Southampton, UK",
-   "license": "CC BY-SA 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Raisin_bread_crumb_shot_(6274216810).jpg",
-   "zx": 57,
-   "zy": 54
+   "page": "https://commons.wikimedia.org/wiki/File:Bread_Omlet.jpg",
+   "zx": 46,
+   "zy": 51
   }
  ]
 }
