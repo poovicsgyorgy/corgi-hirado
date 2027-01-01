@@ -1,8 +1,20 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T05:41+01:00",
- "count": 6,
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T05:41+01:00",
+ "count": 5,
  "articles": [
+  {
+   "title": "Corgi Can Turn Into an Entirely Different Breed Without Moving Anything but His Ears",
+   "summary": "Two breeds for the price of one.",
+   "link": "https://www.msn.com/en-us/news/other/corgi-can-turn-into-an-entirely-different-breed-without-moving-anything-but-his-ears/ar-AA2kHWeU",
+   "source": "PawNation on MSN",
+   "published": "2026-12-31T18:35:00+00:00",
+   "image": "",
+   "lang": "en",
+   "title_hu": "A corgi egészen más fajtává változhat anélkül, hogy a fülén kívül mást mozdítana",
+   "summary_hu": "Két fajta egy áráért.",
+   "category": "Corgi hírek"
+  },
   {
    "title": "Corgi names Jessica Caris chief communications officer",
    "summary": "",
@@ -50,50 +62,26 @@
    "title_hu": "A Corgi Racing legnagyobb látványossága! Leo átveszi a 2026-os Stumpy Stampede címet",
    "summary_hu": "",
    "category": "Események"
-  },
-  {
-   "title": "Merced corgi earns city recognition after reaching National Dog Show finals",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMHdkUHg5dGhDajBJQTdzaGN6X1hEWW5kVTJENnhJcmNnbnpNMWNyQ2hKd2JVa1VpZEpvZnkwZGMxZlUwSVBLWW9tMDN5RlNjTVRSSERQc3UxaHk2T2FkUkpvU3d5MmhuVWpDM1U2WnRSNWVQb05idUxlLTlMVTQ3TmxoelRPUU5sODZLdnZ5T3pLMExDYlhpc3ZKa1V0djVy?oc=5",
-   "source": "Los Banos Enterprise",
-   "published": "2026-12-29T20:04:10+00:00",
-   "image": "",
-   "lang": "en",
-   "title_hu": "A Merced corgi városi elismerést kapott, miután bejutott a Nemzeti Kutyakiállítás döntőjébe",
-   "summary_hu": "",
-   "category": "Események"
-  },
-  {
-   "title": "Corgi Appoints Jessica Caris, Former Bloomberg Reporter, CNN Producer and Walmart Executive, as Chief Communications Officer",
-   "summary": "Caris joins Corgi from Walmart, where she served as Senior Director of Business Strategy and Executive Communications at Sam's Club. Her career spans some of the world's most recognizable media, ...",
-   "link": "https://www.morningstar.com/news/pr-newswire/20261229sf27657/corgi-appoints-jessica-caris-former-bloomberg-reporter-cnn-producer-and-walmart-executive-as-chief-communications-officer",
-   "source": "Morningstar",
-   "published": "2026-12-29T07:43:00+00:00",
-   "image": "http://www.bing.com/th?id=ONUT.dIMSguzg1xdRjZnJaioqpA&pid=News",
-   "lang": "en",
-   "title_hu": "Corgi kinevezi Jessica Carist, a Bloomberg korábbi riporterét, a CNN producerét és a Walmart ügyvezetőjét kommunikációs vezérigazgatónak",
-   "summary_hu": "Caris a Walmarttól csatlakozik Corgihoz, ahol a Sam's Club üzleti stratégiai és vezetői kommunikációs igazgatójaként dolgozott. Karrierje a világ legismertebb médiáit öleli fel,...",
-   "category": "Corgi hírek"
   }
  ],
  "quiz": [
   {
-   "date": "2026-07",
+   "date": "2024-05",
    "region": "Világ",
-   "title_hu": "„Megmenthetem őket!”: Ismerje meg a „Corgi Whisperer”-t, aki 67 kutya életét mentette meg",
-   "title_orig": "‘I Can Save Them!’: Meet the ‘Corgi Whisperer’ Who Saved the Lives of 67 Dogs",
+   "title_hu": "Láttál már Corgi versenyt? (Közzétéve: 2024)",
+   "title_orig": "Have You Ever Seen a Corgi Race? (Published 2024)",
    "summary_hu": "",
-   "source": "Woman's World",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVk5uZXNYNlFra1Y3VmQxaS1faXk2UGVHR1ZvUTgwSC03a3lkVk0xNXlCbHJuVlR4X25Fc2hwUU5zN2ZjUlhaZTFiOVpqWHoybFdBN3RTS1EzUFVuOC1JSEZWdWY0YWEtVmh5YVFhR09FanpCQllWalBYYnROXzhSUG9aMERoS0ptMnNjMmhEM0hJVGxnX2ltZkdvMno?oc=5",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50VEU3dHAtMG9JYnU3NjlCdFk0X1YzeFR0bzlQNmU2cmU0SUlpdlhJOHdrdzhvQk5BSUw4b1dlYjdIbjlpSU5JRVpzLXNPRGpVc2xTcVFzblpoaVoyVWxhMmxvTEczbFEwS1hSd0ZZWS1ESVY5OFJzSFV3Sy1NUQ?oc=5",
    "fake": false,
    "id": 0
   },
   {
-   "date": "1999-07",
+   "date": "2007-05",
    "region": "Magyarország",
-   "title_hu": "Corgis futamot tartottak a zalaegerszegi lóversenypályán a szünetben – Brumi nyert",
-   "summary_hu": "A nézők a lovak helyett a corgiknak szurkoltak a legjobban. Több kutya félúton inkább a közönséghez szaladt.",
-   "explanation": "Ezen a pályán nem volt corgi-futam – kamu.",
+   "title_hu": "Corgi-sétát rendeztek Szekszárdon: 52 kutya vonult végig a főtéren",
+   "summary_hu": "A szervezők eredetileg húsz-harminc résztvevőre számítottak. A menet végén a kutyák közös fotón pózoltak a városháza előtt.",
+   "explanation": "Ilyen felvonulásról egyetlen helyi lap sem írt – kamu.",
    "source": "",
    "link": "",
    "title_orig": "",
@@ -101,34 +89,34 @@
    "id": 1
   },
   {
-   "date": "2022-10",
+   "date": "2018-04",
    "region": "Világ",
-   "title_hu": "II. Erzsébet halála óta megugrott a corgik iránti kereslet",
+   "title_hu": "Elpusztult Willow, II. Erzsébet utolsó corgija Susan híres vérvonalából",
    "title_orig": "",
-   "summary_hu": "",
-   "source": "marieclaire.hu",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5STUl5RDM3emZQcDhJRUJVWEJUejkzSThDT0ppTGlnUGUzNHBKSXMwS1BBTnJYdURMV2gwT2NLcXU2V1FkRXVmZ1dLUnp4Z0VJWFlJd09mdEJYX1hTbG1FbE01dVhLR2VCNlFPbUxGM2lYdnd4?oc=5",
+   "summary_hu": "A 14 éves kutyát daganatos betegsége miatt altatták el; Willow a királynő első saját corgijának, Susannak a 14. generációs leszármazottja volt.",
+   "source": "Marie Claire UK",
+   "link": "https://www.marieclaire.co.uk/entertainment/people/queen-elizabeth-willow-591567",
    "fake": false,
    "id": 2
   }
  ],
  "images": [
   {
-   "file": "data/img/2026-12-31-1.jpg",
+   "file": "data/img/2027-01-01-1.jpg",
    "grid": 4,
    "author": "Dog CEO / Stanford Dogs",
    "license": "kutatási adatbázis",
    "page": "https://dog.ceo"
   },
   {
-   "file": "data/img/2026-12-31-2.jpg",
+   "file": "data/img/2027-01-01-2.jpg",
    "grid": 6,
    "author": "Dog CEO / Stanford Dogs",
    "license": "kutatási adatbázis",
    "page": "https://dog.ceo"
   },
   {
-   "file": "data/img/2026-12-31-3.jpg",
+   "file": "data/img/2027-01-01-3.jpg",
    "grid": 12,
    "author": "Dog CEO / Stanford Dogs",
    "license": "kutatási adatbázis",
@@ -140,14 +128,14 @@
    "sign": "Kos",
    "symbol": "♈",
    "dates": "márc. 21. – ápr. 19.",
-   "text": "A Kos-corgi ma fejjel megy a falnak – pontosabban a kanapépárnának. Egy rejtélyes hang ma a fülét is felállítja – mindkettőt, egyszerre, teljes magasságban.",
-   "treat": "egy szem áfonya",
-   "activity": "szimatséta",
-   "tip": "Ha sajtot eszel, ne az orra előtt tedd – vagy készülj az osztozkodásra.",
+   "text": "A Kos-corgi ma fejjel megy a falnak – pontosabban a kanapépárnának. Ma a rövid lábai hosszabbnak tűnnek. Csak a csillagállás miatt.",
+   "treat": "almaszelet (mag nélkül)",
+   "activity": "labdakergetés",
+   "tip": "A fürdetést halaszd holnapra. Ma a csillagok ellene vannak.",
    "ratings": {
     "Falánkság": 3,
-    "Sétakedv": 3,
-    "Csínytevés": 1,
+    "Sétakedv": 2,
+    "Csínytevés": 4,
     "Bújós kedv": 2
    }
   },
@@ -155,73 +143,73 @@
    "sign": "Bika",
    "symbol": "♉",
    "dates": "ápr. 20. – máj. 20.",
-   "text": "A Bika-corgi ma rendíthetetlen – különösen, ha a vacsoráról van szó. A csillagok szerint ma zörögni fog egy zacskó. Lehet, hogy csak bevásárlószatyor, de a remény hal meg utoljára.",
-   "treat": "sütőtökkocka",
-   "activity": "kötélhúzás",
-   "tip": "Legyen ma egy kis plusz játékidő. Megérdemli. Mindig megérdemli.",
+   "text": "A Bika-corgi ma rendíthetetlen – különösen, ha a vacsoráról van szó. Ma minden fotón tökéletesen mutat – kivéve, ha éppen pislog.",
+   "treat": "brokkolirózsa (egy kicsi)",
+   "activity": "terelés (lehetőleg nem a szomszéd gyerekeit)",
+   "tip": "Ma egy ölelés többet ér bármilyen jutalomfalatnál. Majdnem.",
    "ratings": {
-    "Falánkság": 3,
+    "Falánkság": 4,
     "Sétakedv": 3,
-    "Csínytevés": 1,
-    "Bújós kedv": 5
+    "Csínytevés": 4,
+    "Bújós kedv": 3
    }
   },
   {
    "sign": "Ikrek",
    "symbol": "♊",
    "dates": "máj. 21. – jún. 20.",
-   "text": "Az Ikrek-corgi ma kétszer olyan kíváncsi, mint máskor. Ez sok. A csillagok szerint ma elkapja azt a legyet. Vagy legalábbis nagyon közel kerül hozzá.",
-   "treat": "egy szem áfonya",
-   "activity": "szimatséta",
-   "tip": "Ma kérj tőle dupla adag puszit – bőkezű napja van.",
+   "text": "Az Ikrek-corgi ma beszédes kedvében van – minden mókusról lesz véleménye. A csillagok szerint ma zörögni fog egy zacskó. Lehet, hogy csak bevásárlószatyor, de a remény hal meg utoljára.",
+   "treat": "sárgarépa",
+   "activity": "ablakon kinézés",
+   "tip": "Rejts el egy jutalomfalatot – ma kiváló szimatoló napja van.",
    "ratings": {
-    "Falánkság": 5,
-    "Sétakedv": 3,
-    "Csínytevés": 5,
-    "Bújós kedv": 2
+    "Falánkság": 4,
+    "Sétakedv": 1,
+    "Csínytevés": 4,
+    "Bújós kedv": 1
    }
   },
   {
    "sign": "Rák",
    "symbol": "♋",
    "dates": "jún. 21. – júl. 22.",
-   "text": "A Rák-corgi ma nagyon érzékeny: egy leejtett sajtdarab is könnyeket csalhat a szemébe (az örömtől). Ma bátran megugatja a postást. Utána farokcsóválással kér bocsánatot – vagyis popsiriszálással, mert farokból nem sok jutott.",
-   "treat": "sajtkocka",
-   "activity": "plüssmentés",
-   "tip": "Legyen ma egy kis plusz játékidő. Megérdemli. Mindig megérdemli.",
+   "text": "A Rák-corgi ma nagyon érzékeny: egy leejtett sajtdarab is könnyeket csalhat a szemébe (az örömtől). Ma a kedvenc plüssét alaposan átvizsgálja, és elfogadhatatlannak találja a tölteléket.",
+   "treat": "főtt pulykafalat",
+   "activity": "szimatséta",
+   "tip": "Fotózd le ma – különösen fotogén napja van.",
    "ratings": {
-    "Falánkság": 4,
+    "Falánkság": 3,
     "Sétakedv": 5,
-    "Csínytevés": 2,
-    "Bújós kedv": 1
+    "Csínytevés": 3,
+    "Bújós kedv": 3
    }
   },
   {
    "sign": "Oroszlán",
    "symbol": "♌",
    "dates": "júl. 23. – aug. 22.",
-   "text": "Az Oroszlán-corgi ma tapsot vár minden egyes „ül” után. Ma egy régi ismerős tér vissza az életébe: a kanapé alá gurult labda.",
-   "treat": "sütőtökkocka",
-   "activity": "kötélhúzás",
-   "tip": "A fürdetést halaszd holnapra. Ma a csillagok ellene vannak.",
+   "text": "Az Oroszlán-corgi ma tudja, hogy ő a környék legszebbje. Igaza van. Egy rejtélyes hang ma a fülét is felállítja – mindkettőt, egyszerre, teljes magasságban.",
+   "treat": "banánkarika",
+   "activity": "fülvakargatás",
+   "tip": "Ma tanítsd meg egy új trükkre – fogékony napja van.",
    "ratings": {
-    "Falánkság": 5,
+    "Falánkság": 4,
     "Sétakedv": 4,
-    "Csínytevés": 1,
-    "Bújós kedv": 2
+    "Csínytevés": 5,
+    "Bújós kedv": 4
    }
   },
   {
    "sign": "Szűz",
    "symbol": "♍",
    "dates": "aug. 23. – szept. 22.",
-   "text": "A Szűz-corgi ma rendet rak: minden játékát a te ágyadba hordja. Ma titkos küldetésen vesz részt: megtalálni a konyha utolsó morzsáját.",
-   "treat": "jutalomfalat-morzsa",
-   "activity": "plüssmentés",
-   "tip": "Ma hagyd, hogy ő válassza a séta útvonalát.",
+   "text": "A Szűz-corgi ma precíz: pontosan 17:59-kor jelzi, hogy 18:00-kor vacsora van. Kedvező nap a barátkozásra: a szomszéd kutyával ma végre megbeszélik a kerítés-ügyet.",
+   "treat": "egy szem áfonya",
+   "activity": "bújócska a takaró alatt",
+   "tip": "Rejts el egy jutalomfalatot – ma kiváló szimatoló napja van.",
    "ratings": {
     "Falánkság": 4,
-    "Sétakedv": 1,
+    "Sétakedv": 4,
     "Csínytevés": 2,
     "Bújós kedv": 3
    }
@@ -230,29 +218,29 @@
    "sign": "Mérleg",
    "symbol": "♎",
    "dates": "szept. 23. – okt. 22.",
-   "text": "A Mérleg-corgi ma nem tud dönteni: labda vagy kötél? Mindkettő. Egy váratlan mókus felbukkanása ma mindent megváltoztat.",
-   "treat": "rágócsont",
-   "activity": "plüssmentés",
-   "tip": "Dicsérd meg a füleit. Tudja, hogy szépek, de jólesik hallani.",
+   "text": "A Mérleg-corgi ma mindenkinek egyformán osztja a puszit. Ma minden lehulló falevél személyes kihívás lesz.",
+   "treat": "egy szem áfonya",
+   "activity": "napozás",
+   "tip": "Ma hagyd, hogy ő válassza a séta útvonalát.",
    "ratings": {
-    "Falánkság": 3,
-    "Sétakedv": 5,
+    "Falánkság": 5,
+    "Sétakedv": 3,
     "Csínytevés": 3,
-    "Bújós kedv": 4
+    "Bújós kedv": 1
    }
   },
   {
    "sign": "Skorpió",
    "symbol": "♏",
    "dates": "okt. 23. – nov. 21.",
-   "text": "A Skorpió-corgi ma átható tekintettel figyel – főleg, amikor eszel. Ma a szél felborzolja a bundáját. Ettől csak még cukibb lesz.",
-   "treat": "főtt tojásdarabka",
-   "activity": "pocakvakarás",
-   "tip": "Rejts el egy jutalomfalatot – ma kiváló szimatoló napja van.",
+   "text": "A Skorpió-corgi ma titokzatos: elásott valamit, és nem árulja el, mit. Ma a sétán minden fát alaposan megszagol. Ez az ő reggeli hírolvasása.",
+   "treat": "egy szem áfonya",
+   "activity": "pacsi-gyakorlás",
+   "tip": "Ma kérj tőle dupla adag puszit – bőkezű napja van.",
    "ratings": {
-    "Falánkság": 4,
-    "Sétakedv": 3,
-    "Csínytevés": 5,
+    "Falánkság": 5,
+    "Sétakedv": 4,
+    "Csínytevés": 2,
     "Bújós kedv": 1
    }
   },
@@ -260,72 +248,72 @@
    "sign": "Nyilas",
    "symbol": "♐",
    "dates": "nov. 22. – dec. 21.",
-   "text": "A Nyilas-corgi ma felfedező kedvében van – a szomszéd kertje is a térkép része. Délután rövid, de heves zoomie-roham várható a nappaliban.",
-   "treat": "sütőtökkocka",
-   "activity": "napozás",
-   "tip": "Ma kérj tőle dupla adag puszit – bőkezű napja van.",
+   "text": "A Nyilas-corgi ma kalandra vágyik: minden bokor mögött új világ vár. Délután leheveredik egy napfoltba, és addig nem mozdul, amíg a nap tovább nem vándorol.",
+   "treat": "rágócsont",
+   "activity": "bújócska a takaró alatt",
+   "tip": "Rejts el egy jutalomfalatot – ma kiváló szimatoló napja van.",
    "ratings": {
     "Falánkság": 3,
-    "Sétakedv": 1,
-    "Csínytevés": 2,
-    "Bújós kedv": 1
+    "Sétakedv": 3,
+    "Csínytevés": 3,
+    "Bújós kedv": 2
    }
   },
   {
    "sign": "Bak",
    "symbol": "♑",
    "dates": "dec. 22. – jan. 19.",
-   "text": "A Bak-corgi ma minden családtagot összeterel a nappaliba. Ma úgy tesz, mintha nem hallaná a nevét. A „sajt” szót viszont a ház másik végéből is meghallja.",
-   "treat": "almaszelet (mag nélkül)",
-   "activity": "labdakergetés",
-   "tip": "Ha sajtot eszel, ne az orra előtt tedd – vagy készülj az osztozkodásra.",
+   "text": "A Bak-corgi ma komoly és szorgalmas: a terelést nagyon komolyan veszi. A Mars energiát ad: ma kétszer annyit ugrál, mint tegnap.",
+   "treat": "jutalomfalat-morzsa",
+   "activity": "pacsi-gyakorlás",
+   "tip": "Fotózd le ma – különösen fotogén napja van.",
    "ratings": {
-    "Falánkság": 3,
-    "Sétakedv": 3,
-    "Csínytevés": 4,
-    "Bújós kedv": 1
+    "Falánkság": 5,
+    "Sétakedv": 5,
+    "Csínytevés": 3,
+    "Bújós kedv": 3
    }
   },
   {
    "sign": "Vízöntő",
    "symbol": "♒",
    "dates": "jan. 20. – febr. 18.",
-   "text": "A Vízöntő-corgi ma a saját feje után megy. Mint mindig, csak most stílusosabban. A nap meglepetése: valaki hazahoz egy új játékot. Vagy csak egy kartondobozt. Az is ugyanolyan jó.",
+   "text": "A Vízöntő-corgi ma eredeti: új alvópózt talál ki, fejjel lefelé, mancsokkal az ég felé. Ma megtanul egy új trükköt. Valószínűleg azt, hogyan kell kinyitni a kamraajtót.",
    "treat": "főtt tojásdarabka",
-   "activity": "terelés (lehetőleg nem a szomszéd gyerekeit)",
-   "tip": "Rejts el egy jutalomfalatot – ma kiváló szimatoló napja van.",
+   "activity": "napozás",
+   "tip": "Legyen ma egy kis plusz játékidő. Megérdemli. Mindig megérdemli.",
    "ratings": {
-    "Falánkság": 4,
-    "Sétakedv": 2,
-    "Csínytevés": 4,
-    "Bújós kedv": 4
+    "Falánkság": 5,
+    "Sétakedv": 3,
+    "Csínytevés": 1,
+    "Bújós kedv": 2
    }
   },
   {
    "sign": "Halak",
    "symbol": "♓",
    "dates": "febr. 19. – márc. 20.",
-   "text": "A Halak-corgi ma álmodozó: a mancsai álmában is futnak. Ma a fürdetésről szóló pletykák szerencsére alaptalannak bizonyulnak.",
-   "treat": "sajtkocka",
-   "activity": "szimatséta",
-   "tip": "A zoknikat ma tedd biztonságos magasságba.",
+   "text": "A Halak-corgi ma együttérző: ha szomorú vagy, rád fekszik mind a tizenkét kilójával. Ma kiderül, hogy a rövid láb nem akadály: a kanapéra is feljut. Egy kis segítséggel.",
+   "treat": "banánkarika",
+   "activity": "pocakvakarás",
+   "tip": "Vigyázz a vacsorádra: ma különösen meggyőző a tekintete.",
    "ratings": {
-    "Falánkság": 4,
+    "Falánkság": 3,
     "Sétakedv": 2,
-    "Csínytevés": 1,
-    "Bújós kedv": 5
+    "Csínytevés": 3,
+    "Bújós kedv": 3
    }
   }
  ],
  "bread": [
   {
-   "file": "data/img/2026-12-31-kenyer1.jpg",
+   "file": "data/img/2027-01-01-kenyer1.jpg",
    "corgi": false,
-   "author": "Sailko",
-   "license": "Public domain",
-   "page": "https://commons.wikimedia.org/wiki/File:Chardin,_la_brioche,_1763.JPG",
-   "zx": 65,
-   "zy": 60
+   "author": "Bahnfrend",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Classic_Roll,_Cinnabon_Westfield_Carousel,_2026_(01).jpg",
+   "zx": 63,
+   "zy": 49
   }
  ]
 }
